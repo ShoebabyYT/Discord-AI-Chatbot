@@ -13,6 +13,15 @@
 - [x] Reply and Multi-User Context: Uses replied-to messages and speaker names as chat context.
 - [x] Multiple AI Providers: Supports Ollama and OpenAI-compatible APIs with optional fallback.
 - [x] Memory Slash Commands: `/remember`, `/forget`, `/memory`, and `/personality`.
+- [x] Automatic Hardware Detection: Detects CPU, GPU, system RAM, and available memory.
+- [x] AMD and Intel GPU Support: Detects AMD, Intel, and NVIDIA graphics hardware.
+- [x] CPU Compatibility: Supports both Intel and AMD processors.
+- [x] Available RAM Detection: Checks available system memory instead of just installed RAM.
+- [x] Intelligent Model Selection: Automatically selects a suitable AI model based on system hardware.
+- [x] Model Compatibility Checks: Evaluates whether a selected model can comfortably fit within available memory.
+- [x] Automatic Configuration: Automatically updates .env with the selected model and configuration.
+- [x] Simplified Installation: Automatically installs Ollama and downloads the required AI model.
+- [x] Discord Token Setup: Prompts you for your Discord bot token during setup, so you no longer need to manually edit .env.
 
 </details>
 
@@ -31,7 +40,31 @@
 Download or clone the repository from GitHub.
 
 ### Step 2. Run Setup
-Double-click Setup.bat. This automatically installs Ollama and downloads the required AI model. If you want to use a different model, open a terminal and run ollama pull <model-name> (e.g. ollama pull llama3.2:3b), then double-click Setup.bat again. It will detect the new model and automatically update your .env.
+Step 2. Run Setup
+
+Double-click Setup.bat.
+
+The installer automatically:
+
+Detects your system hardware.
+
+Identifies your CPU and available system RAM.
+
+Detects NVIDIA, AMD, and Intel GPUs where supported.
+
+Evaluates available memory for AI model selection.
+
+Recommends a suitable AI model for your hardware.
+
+Installs Ollama if it is not already installed.
+
+Downloads the selected AI model.
+
+Configures your .env file automatically.
+
+Prompts you for your Discord bot token.
+
+No manual .env editing is required during normal installation.
 
 ### Step 3. Create a Discord bot
 Go to the [Discord Developer Portal](https://discord.com/developers/applications) and create a new application.
