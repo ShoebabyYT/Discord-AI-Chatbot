@@ -28,6 +28,18 @@ if not exist "Main.py" (
     goto ERROR
 )
 
+echo Enter your Discord bot token.
+echo (Your token is passed directly to the bot and is not written to .env.)
+setlocal DisableDelayedExpansion
+set /p "DISCORD_TOKEN=Discord bot token: "
+endlocal & set "DISCORD_TOKEN=%DISCORD_TOKEN%"
+
+if not defined DISCORD_TOKEN (
+    echo [ERROR] No Discord bot token was entered.
+    goto ERROR
+)
+
+echo.
 echo Checking Ollama...
 
 curl.exe -fsS "%OLLAMA_URL%/api/tags" >nul 2>&1
