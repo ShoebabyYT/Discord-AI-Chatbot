@@ -40,7 +40,7 @@ Feature requests, planned improvements, and long-term development goals for the 
 
 ## ✨ New Features
 
-- [ ] **Image Detection and Generation**
+- [X] **Image Detection and Generation**
   - Detect and describe images sent by users using vision models.
   - Generate images from user-provided prompts.
 
