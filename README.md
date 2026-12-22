@@ -22,6 +22,7 @@
 - [x] Automatic Configuration: Automatically updates .env with the selected model and configuration.
 - [x] Simplified Installation: Automatically installs Ollama and downloads the required AI model.
 - [x] Discord Token Setup: Prompts you for your Discord bot token during setup, so you no longer need to manually edit .env.
+- [x] Image Generation
 
 </details>
 
