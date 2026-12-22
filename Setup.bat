@@ -210,7 +210,7 @@ echo ==========================================
 echo         Setup complete!
 echo     Model in use: %MODEL%
 echo     Context size: %NUM_CTX%
-echo     Run Start.Bat to start the bot!
+echo     Run Start.Bat to start the AI Bot!
 echo         Have A Good Day
 echo ==========================================
 pause
